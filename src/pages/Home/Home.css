@@ -12,7 +12,7 @@
 
 .home-main {
         position: absolute;
-        top: 30%;
+        top: 31%;
         left: 24%;
         width: 60%;
         height: 48%;
@@ -33,6 +33,16 @@ h1 {
     padding-bottom: 4px;
     width: 100%;
 }
+
+h2 {
+    color: #ffffff;
+    font-size: clamp(1.5rem, 2.5vw, 2rem);
+    text-shadow: 0 0 10px rgba(0, 229, 255, 0.681);
+    text-align: center;
+    letter-spacing: 1.5px;
+    padding-top: 50px;
+}
+
 
 .home-main .menu-buttons {
     display: flex;
@@ -74,3 +84,110 @@ h1 {
 .home-main button:hover a {
     color: #09131c;
 }
+
+.rick-character {
+    position: absolute;
+    bottom: 0;          
+    left: 67%;
+    height: 75%;
+    width: auto;
+    z-index: 5; 
+    pointer-events: none;
+}
+
+
+@media screen and (max-width: 1024px) {
+    .rick-character {
+        height: 60%;
+        left: 67%;
+    }
+}
+
+@media screen and (max-width: 1024px), screen and (max-height: 650px) {
+    .home-main {
+        top: 28%;
+        height: 53%;
+        left: 25%;
+    }
+
+    .home-main h1 {
+        font-size: 1.15rem;
+        letter-spacing: 1px;
+    }
+
+    .home-main .menu-buttons {
+        gap: 20px;
+        max-width: 330px;
+    }
+
+    .home-main button {
+        border-width: 1.5px;
+    }
+
+    .home-main button a {
+        padding: 6px 10px;
+        font-size: 0.95rem;
+    }
+}
+
+/* Levý informační HUD panel (zobrazí se po najetí na tlačítko) */
+
+.info-box {
+    position: absolute;
+    top: 30%;
+    left: 2.5%;
+    width: 23%;          /* Šířka přesně do volného místa vlevo od monitoru */
+    min-height: 220px;
+    background-color: rgba(9, 6, 66, 0.88);
+    border: 2px solid #00e5ff;
+    border-left: 6px solid #39ff14; /* Zelený akcent na levém okraji */
+    border-radius: 8px;
+    padding: 18px;
+    box-shadow: 0 0 20px rgba(0, 229, 255, 0.4);
+    z-index: 10;
+    pointer-events: none; /* Nebude bránit myši */
+    animation: fadeInBox 0.25s ease-out;
+}
+
+.info-box h3 {
+    color: #39ff14;
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+    border-bottom: 1px solid rgba(0, 229, 255, 0.3);
+    padding-bottom: 5px;
+}
+
+.info-box p {
+    color: #ffffff;
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+/* Plynulé zjevení rámečku */
+@keyframes fadeInBox {
+    from {
+        opacity: 0;
+        transform: translateX(-15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* Úprava pro menší monitory */
+@media screen and (max-width: 1200px) {
+    .info-box {
+        width: 24%;
+        padding: 12px;
+    }
+    .info-box h3 {
+        font-size: 0.95rem;
+    }
+    .info-box p {
+        font-size: 0.85rem;
+    }
+}
+
+
