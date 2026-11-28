@@ -1,0 +1,91 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #02060c; 
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  font-family: 'Chakra Petch', sans-serif;
+}
+
+.screen-wrapper {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  max-width: 177.78vh;  
+  max-height: 56.25vw;  
+  
+  background-image: url('../../Images/ImgInProgram/background_wellcome.png');
+  background-size: 100% 100%; 
+  background-repeat: no-repeat;
+}
+
+main {
+  position: absolute;
+  top: 22%;     
+  left: 25.5%;
+  width: 63%;
+  height: 56%;
+
+  display: flex;
+  flex-direction: column-reverse;
+  justify-content: space-between;
+  align-items: flex-start;
+  
+  padding: 1.5% 2.5%;
+}
+
+.motivation_text span:first-child {
+  font-size: clamp(1.5rem, 2.2vw, 2.35rem); 
+  font-weight: bold;
+  color: #ffffff;
+  border-left: 4px solid rgb(166, 212, 229);
+  padding-left: 12px;
+}
+
+.motivation_text {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(8px, 1.2vw, 18px);
+  color: #e0f7fa;
+  font-size: clamp(1.15rem, 1.7vw, 1.75rem);
+  line-height: 1.45;
+  text-shadow: 0 0 8px rgb(0, 229, 255);
+  font-weight: 600;
+}
+
+main button {
+  background-color: #090642;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  padding: 0;
+  box-shadow: 0 0 15px rgb(166, 212, 229);
+  transition: all 0.25s ease;
+  align-self: flex-end;
+  margin-right: 14%;
+}
+
+main button:hover {
+  background-color: #66ff47;
+  box-shadow: 0 0 25px rgb(166, 212, 229);
+  transform: translateY(-2px) scale(1.03);
+}
+
+main button a {
+  display: inline-block;
+  padding: clamp(8px, 0.9vw, 14px) clamp(14px, 1.6vw, 26px);
+  color: #ffffff;
+  font-family: 'Chakra Petch', sans-serif;
+  text-decoration: none;
+  font-weight: 800;
+  font-size: clamp(0.75rem, 1vw, 1.05rem);
+  letter-spacing: 1px;
+}
