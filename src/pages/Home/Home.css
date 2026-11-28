@@ -1,0 +1,76 @@
+.home-screen {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    max-width: 100%;
+    max-height: 100%;
+    margin: auto;
+    background-image: url('../../Images/ImgInProgram/background_home.gif');
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+}
+
+.home-main {
+        position: absolute;
+        top: 30%;
+        left: 24%;
+        width: 60%;
+        height: 48%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 20px;
+}
+
+h1 {
+    color: #ffffff;
+    font-size: clamp(3rem, 4.5vw, 4.8rem);
+    text-shadow: 0 0 10px rgba(0, 229, 255, 0.9);
+    text-align: center;
+    letter-spacing: 1.5px;
+    border-bottom: 2px solid #00e5ff;
+    padding-bottom: 4px;
+    width: 100%;
+}
+
+.home-main .menu-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: clamp(14px, 2vh, 22px);
+    width: 85%;
+    max-width: 480px;
+    align-items: center;
+}
+
+.home-main button {
+    background-color: rgba(9, 6, 66, 0.85);
+    border: 2px solid #00e5ff;
+    border-radius: 6px;
+    padding: 0;
+    box-shadow: 0 0 10px #00e5ff;
+    transition: all 0.2s ease;
+    width: 100%;
+    cursor: pointer;
+}
+
+.home-main button:hover {
+    background-color: #39ff14;
+    box-shadow: 0 0 20px rgba(57, 255, 20, 0.9);
+    transform: scale(1.03);
+}
+
+.home-main button a {
+    display: block;
+    padding: clamp(8px, 1.1vh, 13px) 16px;
+    color: #ffffff;
+    text-decoration: none;
+    font-family: 'Chakra Petch', sans-serif;
+    font-weight: 700;
+    font-size: clamp(1.4rem, 2vw, 1.8rem);
+    text-align: center;
+}
+
+.home-main button:hover a {
+    color: #09131c;
+}

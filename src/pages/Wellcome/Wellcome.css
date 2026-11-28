@@ -5,7 +5,7 @@
 }
 
 body {
-  background-color: #02060c; 
+  background-color: #02060c;
   width: 100vw;
   height: 100vh;
   display: flex;
@@ -19,31 +19,29 @@ body {
   position: relative;
   width: 100vw;
   height: 100vh;
-  max-width: 177.78vh;  
-  max-height: 56.25vw;  
-  
+  max-width: 177.78vh;
+  max-height: 56.25vw;
   background-image: url('../../Images/ImgInProgram/background_wellcome.png');
-  background-size: 100% 100%; 
+  background-size: 100% 100%;
   background-repeat: no-repeat;
 }
 
 main {
   position: absolute;
-  top: 22%;     
+  top: 22%;
   left: 25.5%;
   width: 63%;
   height: 56%;
-
   display: flex;
   flex-direction: column-reverse;
   justify-content: space-between;
   align-items: flex-start;
-  
+
   padding: 1.5% 2.5%;
 }
 
 .motivation_text span:first-child {
-  font-size: clamp(1.5rem, 2.2vw, 2.35rem); 
+  font-size: clamp(1.5rem, 2.2vw, 2.35rem);
   font-weight: bold;
   color: #ffffff;
   border-left: 4px solid rgb(166, 212, 229);
