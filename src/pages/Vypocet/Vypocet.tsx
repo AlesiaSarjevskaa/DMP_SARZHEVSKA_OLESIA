@@ -1,13 +1,16 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
+// @ts-ignore
+import './Vypocet.css';
 
-export default function Vypocet() {
-  return (
-    <main>
-      <button><Link to="/">back</Link></button>
-      <button><Link to="/uzToMam">Už to mam </Link></button>
-      <button><Link to="/vypocet2">Jdeme dál!</Link></button>
-      <button><Link to="/nevimCoSTim">Nevím co s tím</Link></button>
-    </main>
-  )
+interface SubnetRequirement {
+  id: number;
+  name: string;
+  hosts: number;
+  prefix: number;
+  network: string;
+  broadcast: string;
+  firstHost: string;
+  lastHost: string;
 }
+

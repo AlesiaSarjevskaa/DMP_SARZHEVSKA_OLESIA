@@ -1,0 +1,233 @@
+/* Celá stránka procvičování */
+.vypocet-screen {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    max-width: 100%;
+    max-height: 100%;
+    margin: auto;
+    background-color: #000000;
+    background-size: cover;
+    background-repeat: no-repeat;
+    overflow-y: auto;
+    font-family: 'Chakra Petch', sans-serif;
+    color: #ffffff;
+    padding: 20px 40px;
+    box-sizing: border-box;
+}
+
+/* Tlačítko zpět domů */
+.back-btn {
+    display: inline-block;
+    color: #00e5ff;
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+    border: 1px solid #00e5ff;
+    padding: 6px 14px;
+    border-radius: 4px;
+    background-color: rgba(0, 229, 255, 0.1);
+    box-shadow: 0 0 8px rgba(0, 229, 255, 0.3);
+    transition: all 0.2s ease;
+}
+
+.back-btn:hover {
+    background-color: #00e5ff;
+    color: #050515;
+    box-shadow: 0 0 15px rgba(0, 229, 255, 0.8);
+}
+
+/* Nadpisy */
+.vypocet-screen h1 {
+    color: #ffffff;
+    font-size: clamp(1.6rem, 2.5vw, 2.2rem);
+    text-shadow: 0 0 10px rgba(0, 229, 255, 0.9);
+    letter-spacing: 1.5px;
+    border-bottom: 2px solid #00e5ff;
+    padding-bottom: 8px;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    color: #39ff14;
+    font-size: clamp(0.9rem, 1.2vw, 1.1rem);
+    text-shadow: 0 0 8px rgba(57, 255, 20, 0.6);
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+}
+
+/* Sekce pro zadání prefixu */
+.prefix-input-box {
+    background-color: rgba(9, 6, 66, 0.85);
+    border: 2px solid #00e5ff;
+    border-radius: 8px;
+    padding: 15px 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 0 15px rgba(0, 229, 255, 0.3);
+    max-width: 600px;
+}
+
+.prefix-input-box label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    font-size: 1rem;
+}
+
+.input-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.slash {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #39ff14;
+}
+
+.prefix-input-box input {
+    background-color: rgba(3, 3, 11, 0.9);
+    border: 2px solid #00e5ff;
+    border-radius: 4px;
+    color: #ffffff;
+    font-family: 'Chakra Petch', sans-serif;
+    font-size: 1.2rem;
+    padding: 6px 12px;
+    width: 100px;
+    text-align: center;
+    outline: none;
+    box-shadow: inset 0 0 5px rgba(0, 229, 255, 0.5);
+}
+
+.prefix-input-box input:focus {
+    border-color: #39ff14;
+    box-shadow: inset 0 0 8px rgba(57, 255, 20, 0.8);
+}
+
+.prefix-input-box button {
+    background-color: rgba(0, 229, 255, 0.2);
+    border: 2px solid #00e5ff;
+    color: #ffffff;
+    font-family: 'Chakra Petch', sans-serif;
+    font-weight: bold;
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.prefix-input-box button:hover {
+    background-color: #00e5ff;
+    color: #050515;
+    box-shadow: 0 0 10px #00e5ff;
+}
+
+.error-msg {
+    color: #ff3333;
+    font-size: 0.9rem;
+    margin-top: 8px;
+    text-shadow: 0 0 5px rgba(255, 51, 51, 0.6);
+}
+
+/* Terminál s vygenerovaným příkladem */
+.problem-terminal {
+    background-color: rgba(9, 6, 66, 0.9);
+    border: 2px solid #00e5ff;
+    border-left: 6px solid #39ff14;
+    border-radius: 8px;
+    padding: 20px;
+    max-width: 600px;
+    box-shadow: 0 0 20px rgba(0, 229, 255, 0.3);
+    animation: fadeInTerm 0.3s ease-out;
+}
+
+.target-ip h2 {
+    font-size: 1.1rem;
+    color: #cccccc;
+    margin-bottom: 5px;
+}
+
+.ip-badge {
+    display: inline-block;
+    background-color: rgba(57, 255, 20, 0.15);
+    border: 1px solid #39ff14;
+    color: #39ff14;
+    font-size: 1.4rem;
+    font-weight: bold;
+    padding: 4px 12px;
+    border-radius: 4px;
+    letter-spacing: 1px;
+    text-shadow: 0 0 8px rgba(57, 255, 20, 0.6);
+    margin-bottom: 5px;
+}
+
+.mask-hint {
+    font-size: 0.9rem;
+    color: #88aacc;
+    margin-bottom: 15px;
+}
+
+/* Formulář pro odpovědi */
+.answers-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.form-group label {
+    font-size: 0.95rem;
+    color: #dddddd;
+}
+
+.form-group input {
+    background-color: rgba(3, 3, 11, 0.9);
+    border: 1.5px solid #00e5ff;
+    border-radius: 4px;
+    color: #ffffff;
+    font-family: 'Chakra Petch', sans-serif;
+    font-size: 1rem;
+    padding: 8px 12px;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.form-group input:focus {
+    border-color: #39ff14;
+    box-shadow: 0 0 8px rgba(57, 255, 20, 0.4);
+}
+
+/* Tlačítko pro kontrolu */
+.verify-btn {
+    margin-top: 10px;
+    background-color: #39ff14;
+    border: none;
+    border-radius: 4px;
+    color: #050515;
+    font-family: 'Chakra Petch', sans-serif;
+    font-size: 1.1rem;
+    font-weight: 800;
+    padding: 10px;
+    cursor: pointer;
+    box-shadow: 0 0 15px rgba(57, 255, 20, 0.6);
+    transition: all 0.2s ease;
+}
+
+.verify-btn:hover {
+    background-color: #2eb810;
+    box-shadow: 0 0 25px rgba(57, 255, 20, 0.9);
+    transform: scale(1.02);
+}
+
+/* Výsledek kontroly */
+.result-box {
+    margin-top: 15px;
+    padding: 12px;
+}
