@@ -131,14 +131,14 @@
     text-shadow: 0 0 5px rgba(255, 51, 51, 0.6);
 }
 
-/* Terminál s vygenerovaným příkladem */
+/* Terminál s vygenerovaným příkladem (rozšířený pro VLSM karty) */
 .problem-terminal {
     background-color: rgba(9, 6, 66, 0.9);
     border: 2px solid #00e5ff;
     border-left: 6px solid #39ff14;
     border-radius: 8px;
     padding: 20px;
-    max-width: 600px;
+    max-width: 900px;
     box-shadow: 0 0 20px rgba(0, 229, 255, 0.3);
     animation: fadeInTerm 0.3s ease-out;
 }
@@ -169,6 +169,22 @@
     margin-bottom: 15px;
 }
 
+/* Karta pro jednotlivá oddělení v rámci VLSM */
+.subnet-card {
+    border: 1px solid #00e5ff;
+    padding: 15px;
+    border-radius: 6px;
+    margin-bottom: 15px;
+    background-color: rgba(3, 3, 11, 0.5);
+}
+
+/* Mřížka pro políčka uvnitř karty oddělení */
+.subnet-inputs-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+    gap: 10px;
+}
+
 /* Formulář pro odpovědi */
 .answers-form {
     display: flex;
@@ -183,7 +199,7 @@
 }
 
 .form-group label {
-    font-size: 0.95rem;
+    font-size: 0.9rem;
     color: #dddddd;
 }
 
@@ -193,8 +209,8 @@
     border-radius: 4px;
     color: #ffffff;
     font-family: 'Chakra Petch', sans-serif;
-    font-size: 1rem;
-    padding: 8px 12px;
+    font-size: 0.95rem;
+    padding: 8px 10px;
     outline: none;
     transition: border-color 0.2s;
 }
@@ -230,4 +246,15 @@
 .result-box {
     margin-top: 15px;
     padding: 12px;
+}
+
+@keyframes fadeInTerm {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
 }

@@ -20,14 +20,14 @@ export default function Home() {
       <img src={Rick} alt="Rick" className="rick-character" />
       <main className="home-main">
         <div className="menu-buttons">
-          <button onMouseEnter={() => setHoveredInfo("V této kapitole zjistíš, co je to počítačová síť, jak fungují IP adresy, masky sítě a základy síťové komunikace.")}
-            onMouseLeave={() => setHoveredInfo(null)}><Link to="/teorie">Teorie sítí</Link></button>
-          <button onMouseEnter={() => setHoveredInfo("V této kapitole se naučíš základy subnettingu a jak rozdělit sítě na menší podsítě.")}
-            onMouseLeave={() => setHoveredInfo(null)}><Link to="/navod">Tajný návod na subnetting</Link></button>
-          <button onMouseEnter={() => setHoveredInfo("V této kapitole si vyzkoušíš praktické aplikace získaných znalostí.")}
-            onMouseLeave={() => setHoveredInfo(null)}><Link to="/vypocet">Praktické procvičování</Link></button>
-          <button onMouseEnter={() => setHoveredInfo("V této kapitole si vyzkoušíš své znalosti ve formě kvizu.")}
-            onMouseLeave={() => setHoveredInfo(null)}><Link to="/kviz">Kviz</Link></button>
+          <button onMouseEnter={() => setHoveredInfo("Než začneš cestovat mezidimenzionálními sítěmi, musíš pochopit základy. Zjistíš, co je to počítačová síť, jak fungují IP adresy, masky sítě a proč bez nich tvůj plazmový granát netrefí cíl.")}
+            onMouseLeave={() => setHoveredInfo(null)}><Link to="/teorie">Základy multiverzu (Teorie)</Link></button>
+          <button onMouseEnter={() => setHoveredInfo("Zapomeň na nudné poučky ze školy. V této kapitole ti Rick ukáže svůj tajný postup, jak rozdělit síť na menší podsítě a spočítat všechno z hlava za pár vteřin – bez zdlouhavého převádění do binární soustavy.")}
+            onMouseLeave={() => setHoveredInfo(null)}><Link to="/navod">Rickův plán na subnetting</Link></button>
+          <button onMouseEnter={() => setHoveredInfo("Čas otestovat teorii v praxi! Zadej vlastní prefix hlavní sítě a vyzkoušej si reálné rozdělení kapacity pro jednotlivá oddělení (VLSM) přesně podle zadání z galaktické akademie.")}
+            onMouseLeave={() => setHoveredInfo(null)}><Link to="/vypocet">Subnetting Laboratoř</Link></button>
+          <button onMouseEnter={() => setHoveredInfo("Zkouška dospělosti v multiverzu. Odpověz na záludné otázky ze sítí dřív, než nám dojde energie v portálové zbrani. Zvládneš to bez chyby?")}
+            onMouseLeave={() => setHoveredInfo(null)}><Link to="/kviz">Závěrečný test dimenze</Link></button>
         </div>
       </main>
     </div>
