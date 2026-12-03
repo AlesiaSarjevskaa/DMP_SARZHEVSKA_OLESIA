@@ -68,9 +68,13 @@ export default function Vypocet() {
 
     let currentIpInt = ipToInt(baseNetwork3Octet); // preklad na 32 bit cislo
 
+
+    // Vypočítání podsítí
+    // map - prochází každou podsíť a provádí výpočty pro každou z nich, vrací nové pole s vypočítanými hodnotami
+    // sub - V prvním průchodu je v sub uloženo Oddělení A (s jeho názvem a počtem hostů), ve druhém Oddělení B a ve třetím Oddělení C.
     const solvedSubnets = subnets.map(sub => {
-      const totalNeeded = sub.numOfHosts + 2;
-      let bits = 0;
+      const totalNeeded = sub.numOfHosts + 2; // přidání 2 pro síťovou a broadcastovou adresu
+      let bits = 0; //
       while (Math.pow(2, bits) < totalNeeded) {
         bits++;
       }
