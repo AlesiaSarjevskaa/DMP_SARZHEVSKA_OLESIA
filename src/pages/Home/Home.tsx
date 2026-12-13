@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom';
 // @ts-ignore
 import './Home.css';
 // @ts-ignore
-import Rick from '../../Images/ImgInProgram/Rick.png';
+import Rick2 from '../../Images/ImgInProgram/rick2.png';
 import { useState } from 'react';
 
 export default function Home() {
@@ -82,7 +82,7 @@ export default function Home() {
         </nav>
       </main>
 
-      <img src={Rick} alt="Rick" className="rick" />
+      <img src={Rick2} alt="Rick" className="rick" />
     </div>
   );
 }
