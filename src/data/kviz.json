@@ -1,0 +1,1002 @@
+[
+  {
+    "id": 1,
+    "question": "Proč se používají vrstvové modely?",
+    "options": [
+      "Protože přenos informací je složitý a rozdělením na úrovně lze každou vrstvu řešit samostatně",
+      "Protože nahrazují nutnost používat síťové kabely a routery",
+      "Protože umožňují přenášet data pouze v rámci jedné místnosti"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": 2,
+    "question": "Která vrstva modelu ISO/OSI zajišťuje šifrování, konvertování a kompresi dat?",
+    "options": [
+      "Relační vrstva",
+      "Prezentační vrstva",
+      "Transportní vrstva"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": 3,
+    "question": "Jaký je hlavní úkol fyzické vrstvy modelu ISO/OSI?",
+    "options": [
+      "Překlad doménových jmen na IP adresy",
+      "Převod proudu bitů na signál a naopak, bez zájmu o význam jednotlivých bitů",
+      "Správa uživatelských účtů v doméně"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": 4,
+    "question": "Které vrstvy modelu ISO/OSI odpovídají aplikační vrstvě modelu TCP/IP?",
+    "options": [
+      "Pouze aplikační vrstva",
+      "Aplikační, prezentační a relační vrstva",
+      "Transportní a síťová vrstva"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": 5,
+    "question": "Jaké protokoly patří do transportní vrstvy modelu TCP/IP?",
+    "options": [
+      "TCP (stavový) a UDP (nestavový)",
+      "FTP a DNS",
+      "ARP a ICMP"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": 6,
+    "question": "Co znamená zkratka PAN?",
+    "options": [
+      "Rozlehlou síť propojující města",
+      "Malou osobní síť pro malý počet zařízení (např. Bluetooth)",
+      "Virtuální privátní síť pro správu serverů"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": 7,
+    "question": "Která síť spojuje sítě LAN a MAN (např. Internet)?",
+    "options": [
+      "PAN",
+      "LAN",
+      "WAN"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": 8,
+    "question": "Jaká je charakteristika sběrnicové topologie?",
+    "options": [
+      "Vyžaduje nejméně kabeláže, ale má omezenou délku kabelu a počet stanic",
+      "Všechna zařízení jsou připojena k centrálnímu doménovému řadiči",
+      "Data se šíří výhradně bezdrátově mezi přístupovými body"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": 9,
+    "question": "Jak funguje architektura peer-to-peer (P2P)?",
+    "options": [
+      "Veškerý provoz řídí jediný centrální server s operačním systémem",
+      "Každá stanice může vyčlenit některý svůj prostředek ke sdílení",
+      "Stanice spolu mohou komunikovat pouze přes internetový prohlížeč"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": 10,
+    "question": "Co je typické pro architekturu klient-server?",
+    "options": [
+      "Na serveru je nainstalován OS, který definuje chování sítě",
+      "Neexistuje žádný rozdíl mezi koncovou stanicí a serverem",
+      "Používá se výhradně u bezdrátových sítí Bluetooth"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": 11,
+    "question": "Kolik přípojných bodů se doporučuje plánovat při propojení 20 počítačů?",
+    "options": [
+      "Přesně 20",
+      "Alespoň dvojnásobek (tj. minimálně 40)",
+      "Pouze 5"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": 12,
+    "question": "Jaké stínění má kabel typu FTP?",
+    "options": [
+      "Každý vodič je stíněn samostatnou fólií",
+      "Celý kabel je stíněn fólií",
+      "Kabel nemá žádné stínění"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": 13,
+    "question": "Co označuje zkratka S-FTP?",
+    "options": [
+      "Kabel bez stínění určený jen pro hlas",
+      "FTP kabel doplněný o opletení mědí",
+      "Optické vlákno se dvěma jádry"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": 14,
+    "question": "Jaká je maximální vzdálenost u kategorií kroucené dvojlinky 1–8?",
+    "options": [
+      "50 metrů",
+      "100 metrů",
+      "500 metrů"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": 15,
+    "question": "Jaké přenosové rychlosti a frekvence odpovídají kategorii Cat 5e?",
+    "options": [
+      "100 MHz a 1 000 Mb/s",
+      "10 MHz a 10 Mb/s",
+      "700 MHz a 10 000 Mb/s"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": 16,
+    "question": "Co znamená zkratka PoE?",
+    "options": [
+      "Protocol of Ethernet",
+      "Napájení ethernetem",
+      "Port over Encryption"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": 17,
+    "question": "Jaký je rozdíl mezi full duplex a half duplex?",
+    "options": [
+      "Full duplex přenáší data i v jednom směru, half duplex jen bezdrátově",
+      "Full duplex umí přijímat i odesílat najednou, half duplex v jednu chvíli jen jedno",
+      "Half duplex je rychlejší než full duplex"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": 18,
+    "question": "Co je to pigtail?",
+    "options": [
+      "Optické vlákno zakončené konektorem",
+      "Krimpovací kleště na konektory RJ-45",
+      "Síťový protokol pro překlad adres"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": 19,
+    "question": "Jaký je průměr jádra u singlemode optického vlákna (dle materiálu)?",
+    "options": [
+      "9 mikrometrů",
+      "50 mikrometrů",
+      "125 mikrometrů"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": 20,
+    "question": "Jaké jsou přibližné vzdálenosti pro multimode optická vlákna (dle materiálu)?",
+    "options": [
+      "10 až 20 metrů",
+      "500 až 600 metrů",
+      "Desítky kilometrů bez opakovačů"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": 21,
+    "question": "Jaké vrstvy modelu ISO/OSI pokrývá Ethernet?",
+    "options": [
+      "Fyzickou a linkovou vrstvu",
+      "Relační a prezentační vrstvu",
+      "Pouze aplikační vrstvu"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": 22,
+    "question": "Co se stane s ethernetovým rámcem, pokud je kratší než minimální délka 64 bajtů/jednotek dle zápisu?",
+    "options": [
+      "Je automaticky přeposlán dál",
+      "Je zahozen",
+      "Je zašifrován protokolem TLS"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": 23,
+    "question": "Jaký je hlavní rozdíl mezi HUBem a SWITCHem?",
+    "options": [
+      "HUB pracuje na 7. vrstvě, SWITCH na 1. vrstvě",
+      "HUB pracuje na fyzické vrstvě a posílá vše všem; SWITCH na linkové vrstvě a cílí pomocí MAC/ARP",
+      "HUB směruje pakety mezi různými IP podsítěmi"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": 24,
+    "question": "Jak funguje režim infrastruktury u bezdrátové sítě?",
+    "options": [
+      "Veškerá komunikace probíhá pomocí AP, stanice nikdy nekomunikují přímo mezi sebou",
+      "Není potřeba žádné AP a stanice komunikují napřímo",
+      "Funguje pouze při propojení dvou počítačů kabelem"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": 25,
+    "question": "Kolik použitelných kanálů je v Česku u Wi-Fi (dle materiálu)?",
+    "options": [
+      "5",
+      "11",
+      "24"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": 26,
+    "question": "Které kanály jsou typické pro pásmo 2,4 GHz?",
+    "options": [
+      "1, 6 a 11",
+      "2, 4 a 8",
+      "3, 9 a 13"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": 27,
+    "question": "Co určuje Fresnelova zóna?",
+    "options": [
+      "Počet IP adres ve veřejném rozsahu",
+      "Potřebný volný prostor pro přenos signálu bez překážek (zejména v nejširším místě)",
+      "Maximální velikost poštovní přílohy"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": 28,
+    "question": "Jakou délku má adresa IPv4 a kolik má oktetů?",
+    "options": [
+      "32 bitů, 4 oktety po 8 bitech",
+      "64 bitů, 8 oktetů po 8 bitech",
+      "128 bitů, 4 oktety po 32 bitech"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": 29,
+    "question": "Jakou délku má adresa IPv6?",
+    "options": [
+      "32 bitů",
+      "64 bitů",
+      "128 bitů"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": 30,
+    "question": "Kolik síťových rozhraní má minimálně router?",
+    "options": [
+      "Alespoň 1",
+      "Alespoň 2",
+      "Alespoň 8"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": 31,
+    "question": "Jaký je rozdíl mezi útokem DoS a DDoS?",
+    "options": [
+      "DDoS využívá boty (napadené počítače s malwarem), zatímco DoS ne",
+      "DoS útočí pouze na e-mailové servery, DDoS jen na tiskárny",
+      "DDoS je vždy jen fyzické odpojení kabelu"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": 32,
+    "question": "Co je to Man in the middle (MITM)?",
+    "options": [
+      "Útok, kdy útočník vystupuje jako prostředník, přes nějž prochází komunikace",
+      "Zálohování dat na externí disk",
+      "Metoda rozdělení síťové masky"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": 33,
+    "question": "Co je to honeypot v kontextu bezdrátových sítí / kyberbezpečnosti?",
+    "options": [
+      "Falešné nezabezpečené AP provozované útočníkem, které vytváří dostupnou Wi-Fi síť",
+      "Oficiální antivirový program Windows",
+      "Způsob chlazení síťového racku"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": 34,
+    "question": "Co je to XSS (cross site scripting)?",
+    "options": [
+      "Vkládání skriptu do neošetřeného vstupu",
+      "Změna fyzické MAC adresy síťové karty",
+      "Překlad soukromé IP adresy na veřejnou"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": 35,
+    "question": "Jaký je maximální počet hopů u protokolu RIP?",
+    "options": [
+      "5",
+      "15 (16 znamená nedostupnost)",
+      "100"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": 36,
+    "question": "Jaký je rozdíl mezi RIP 1 a RIP 2?",
+    "options": [
+      "RIP 1 používá broadcast a nepodporuje CIDR; RIP 2 používá multicast (224.0.0.9) a podporuje CIDR",
+      "RIP 1 šifruje provoz pomocí IPsec; RIP 2 funguje jen na IPv6",
+      "RIP 2 nepodporuje autentizaci"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": 37,
+    "question": "Jaký je interval pravidelných aktualizací u protokolu RIP?",
+    "options": [
+      "10 sekund",
+      "30 sekund (± 5 sekund)",
+      "240 sekund"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": 38,
+    "question": "Co znamená split horizon při řešení routovacích smyček?",
+    "options": [
+      "Router nikdy neposílá informace o cestě na rozhraní, ze kterého je dostal",
+      "Router maže celou routovací tabulku každou sekundu",
+      "Všechny pakety se posílají na všechny porty"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": 39,
+    "question": "Jaký algoritmus používá OSPF pro výpočet tras?",
+    "options": [
+      "Dijkstrův algoritmus",
+      "Bubble sort",
+      "RSA algoritmus"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": 40,
+    "question": "Co označuje zkratka ABR v OSPF?",
+    "options": [
+      "Router na rozhraní dvou oblastí",
+      "Záložní e-mailový server",
+      "Protokol pro přenos souborů"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": 41,
+    "question": "Co je to segmentace dat na transportní vrstvě?",
+    "options": [
+      "Dělení dat na menší díly",
+      "Převod textového souboru na obrázek",
+      "Fyzické rozdělení kabelu"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": 42,
+    "question": "Jaký je rozsah čísel portů (16bitové číslo)?",
+    "options": [
+      "0 až 255",
+      "1 až 65 536",
+      "1 024 až 4 096"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": 43,
+    "question": "Jaký je rozsah privilegovaných portů?",
+    "options": [
+      "1 – 1023",
+      "1024 – 49151",
+      "49152 – 65535"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": 44,
+    "question": "Co je to socket?",
+    "options": [
+      "Spojení portu a IP adresy",
+      "Typ optického konektoru",
+      "Nástroj pro správu uživatelských práv"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": 45,
+    "question": "Jak se nazývá datová jednotka protokolu TCP a jak protokolu UDP?",
+    "options": [
+      "TCP: rámec, UDP: paket",
+      "TCP: segment, UDP: datagram",
+      "TCP: buňka, UDP: blok"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": 46,
+    "question": "Jaké kroky probíhají při navazování TCP spojení (three-way handshake)?",
+    "options": [
+      "SYN -> SYN-ACK -> ACK",
+      "FIN -> ACK -> FIN -> ACK",
+      "DISCOVER -> OFFER -> REQUEST -> ACK"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": 47,
+    "question": "Jaká je funkce HAL (Hardware Abstraction Layer) ve Windows Serveru?",
+    "options": [
+      "Zajišťuje unifikovaný přístup k hardwaru, aby nebylo nutné vyvíjet aplikace pro každý specifický HW zvlášť",
+      "Slouží pouze pro grafické rozhraní",
+      "Nahrazuje síťový firewall"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": 48,
+    "question": "Jaká jsou omezení edice Windows Server Essentials (dle materiálu)?",
+    "options": [
+      "Max 25 uživatelů, 50 zařízení, 64 GB RAM, nepodporuje virtualizaci",
+      "Neomezený počet uživatelů a vysoká míra virtualizace",
+      "Pouze pro Linuxové jádro"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": 49,
+    "question": "Jaký je rozdíl mezi User CAL a Device CAL?",
+    "options": [
+      "User CAL je 1 licence na uživatele (více zařízení), Device CAL je 1 licence na zařízení (více uživatelů)",
+      "User CAL platí jen pro tiskárny, Device CAL jen pro administrátory",
+      "Mezi licencemi není žádný rozdíl"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": 50,
+    "question": "Co jsou to role ve Windows Serveru?",
+    "options": [
+      "Úlohy serveru a základní funkcionalita (např. DHCP, DNS)",
+      "Pouze textové skripty v CMD",
+      "Fyzické kabely v rozvaděči"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": 51,
+    "question": "Jaký je rozdíl mezi autentizací a autorizací?",
+    "options": [
+      "Autentizace je prokázání identity; autorizace je přidělení přístupových práv",
+      "Autentizace přiděluje IP adresy; autorizace šifruje disky",
+      "Oba pojmy znamenají totéž"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": 52,
+    "question": "Na jakém protokolu je založena adresářová služba Active Directory (dle materiálu)?",
+    "options": [
+      "LDAP",
+      "FTP",
+      "POP3"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": 53,
+    "question": "Co je to SID v Active Directory?",
+    "options": [
+      "Jednoznačný identifikátor každého objektu v AD",
+      "Nastavení rozlišení monitoru",
+      "Název síťového kabelu"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": 54,
+    "question": "Která role FSMO (Operation Master) spravuje schéma AD?",
+    "options": [
+      "Schema master",
+      "Infrastructure Master",
+      "RID Master"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": 55,
+    "question": "Co je to Organisational Unit (OU) v AD?",
+    "options": [
+      "Nejmenší jednotka, kterou lze vnořovat do sebe a seskupovat v ní objekty stejného typu",
+      "Fyzický síťový přepínač",
+      "Záznam v DNS zóně"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": 56,
+    "question": "K čemu slouží DNS server?",
+    "options": [
+      "K překladu doménových názvů na IP adresy a obráceně",
+      "K ukládání záloh celého pevného disku",
+      "Ke kompresi optických vláken"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": 57,
+    "question": "Kolik je logicky kořenových DNS serverů a jak jsou označeny?",
+    "options": [
+      "13, označeny písmeny A–M",
+      "5, označeny čísly 1–5",
+      "26, označeny písmeny A–Z"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": 58,
+    "question": "Jaký DNS záznam mapuje doménové jméno na IPv6 adresu?",
+    "options": [
+      "A",
+      "AAAA",
+      "MX"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": 59,
+    "question": "Co znamená zkratka DORA u procesu přidělování adresy v DHCP?",
+    "options": [
+      "Discover, Offer, Request, Acknowledge",
+      "Download, Open, Read, Apply",
+      "Domain, Organization, Realm, Authority"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": 60,
+    "question": "Jaká zpráva DHCP znamená, že klient oznamuje konflikt (adresa je již přidělena jinému PC)?",
+    "options": [
+      "DHCPDECLINE",
+      "DHCPRELEASE",
+      "DHCPINFORM"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": 61,
+    "question": "K čemu slouží DHCPRELAY?",
+    "options": [
+      "Předává DHCP broadcast zprávy do další podsítě spolu s informací o původu",
+      "Maže záznamy z DNS cache",
+      "Šifruje webové stránky HTTPS"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": 62,
+    "question": "Kam se fyzicky ukládají GPO politiky (dle zápisu)?",
+    "options": [
+      "Do složky sysvol/domena.local/policies",
+      "Do kořenového adresáře e-mailového klienta",
+      "Na optický disk"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": 63,
+    "question": "Na co se mohou vázat GPO politiky?",
+    "options": [
+      "Na doménu, doménové řadiče a organizační jednotky (OU)",
+      "Pouze na jednotlivé soubory v košíku",
+      "Pouze na síťové kabely"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": 64,
+    "question": "Jak funguje priorita při vyhodnocování GPO politik?",
+    "options": [
+      "Čím nižší číslo, tím vyšší priorita (a vyšší priorita přepisuje nižší)",
+      "Čím vyšší číslo, tím vyšší priorita",
+      "Priority se nikdy nepřepisují"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": 65,
+    "question": "K čemu slouží WMI filtr u GPO?",
+    "options": [
+      "K zacílení politik na hardware počítače (např. podle výrobce PC)",
+      "K blokování reklam v prohlížeči",
+      "K přepočtu metrických jednotek"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": 66,
+    "question": "Co zajišťuje Microsoft Exchange?",
+    "options": [
+      "Groupware služby (mail, kalendář, úkoly, veřejné složky apod.)",
+      "Pouze správu grafických karet",
+      "Překlad programovacího jazyka C++"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": 67,
+    "question": "Jaké dva typy webových aplikací rozlišuje IIS (dle materiálu)?",
+    "options": [
+      "Statické (např. HTML stránky) a dynamické (např. ASP.NET, PHP)",
+      "Lokální a satelitní",
+      "Textové a zvukové"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": 68,
+    "question": "Co znamená příznak UG ve výpisu routovací tabulky (route)?",
+    "options": [
+      "Cíl je dostupný přes gateway (není v lokální síti)",
+      "Rozhraní je odpojeno",
+      "Cíl je zablokován firewallem"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": 69,
+    "question": "Jaká cílová adresa označuje výchozí směr (default gateway)?",
+    "options": [
+      "0.0.0.0",
+      "127.0.0.1",
+      "255.255.255.255"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": 70,
+    "question": "K čemu slouží NAT?",
+    "options": [
+      "K překladu adres (typicky z privátního do veřejného prostoru) kvůli úspoře IP adres",
+      "K automatickému mazání starých e-mailů",
+      "K instalaci ovladačů tiskárny"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": 71,
+    "question": "Co znamená překlad NAT 1:N?",
+    "options": [
+      "Jedna veřejná adresa pro více privátních adres",
+      "Každý počítač má svou vlastní veřejnou IPv6 adresu",
+      "Žádný překlad adres se neprovádí"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": 72,
+    "question": "Jakou prioritu má v nftables dstnat a jakou srcnat (dle zápisu)?",
+    "options": [
+      "dstnat má -100, srcnat má 100",
+      "dstnat má 100, srcnat má -100",
+      "Oba mají vždy hodnotu 0"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": 73,
+    "question": "Jaký je rozdíl mezi akcemi drop a reject v nftables?",
+    "options": [
+      "drop paket tiše zahodí, reject paket zahodí a vrací chybovou hlášku",
+      "drop paket propustí, reject jej zašifruje",
+      "Obě akce přesměrují paket na jiný port"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": 74,
+    "question": "Jaké porty používá Samba pro přímou komunikaci SMB/CIFS?",
+    "options": [
+      "TCP/UDP port 445",
+      "TCP port 21",
+      "UDP port 53"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": 75,
+    "question": "Jakou funkci má démon nmbd v Sambě?",
+    "options": [
+      "Registrace, správa a rozpoznávání jmenných názvů (UDP)",
+      "Správa SQL databází",
+      "Odesílání zpráv přes SMTP"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": 76,
+    "question": "Jaký nástroj Samby otestuje správnost syntaxe konfiguračního souboru?",
+    "options": [
+      "testparam",
+      "ping",
+      "dig"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": 77,
+    "question": "Na jakých portech standardně naslouchá webový server Apache (HTTP/HTTPS)?",
+    "options": [
+      "80 a 443",
+      "25 a 110",
+      "20 a 22"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": 78,
+    "question": "Proč HTTP využívá COOKIES?",
+    "options": [
+      "Protože protokol HTTP je nestavový",
+      "Protože nahrazují DNS server",
+      "Protože zvyšují fyzickou rychlost kabelu"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": 79,
+    "question": "Jaká HTTP metoda slouží ke smazání dat na serveru?",
+    "options": [
+      "DELETE",
+      "GET",
+      "HEAD"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": 80,
+    "question": "Jakou skupinu stavových kódů HTTP označuje řada 4xx?",
+    "options": [
+      "Chyba na straně klienta",
+      "Úspěch",
+      "Přesměrování (redirect)"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": 81,
+    "question": "Jaký protokol používá klient k odesílání pošty (MSA)?",
+    "options": [
+      "SMTP",
+      "FTP",
+      "DHCP"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": 82,
+    "question": "Co znamená zkratka MTA v doručování e-mailů?",
+    "options": [
+      "Mail Transfer Agent (doručení zprávy mezi servery)",
+      "Main Terminal Application",
+      "Mobile Telephone Adapter"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": 83,
+    "question": "Jaký je rozdíl mezi POP3 a IMAP4 (dle materiálu)?",
+    "options": [
+      "IMAP4 umožňuje stáhnout jen záhlaví, pracuje se složkami a zprávu stáhne až po otevření; POP3 stahuje zprávy ze serveru na klienta",
+      "POP3 šifruje všechny zprávy automaticky bez certifikátu, IMAP4 ne",
+      "IMAP4 slouží jen k odesílání pošty, POP3 jen ke čtení"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": 84,
+    "question": "Jaké porty jsou uvedeny pro IMAP4 (nezabezpečeně / zabezpečeně TLS)?",
+    "options": [
+      "143 a 993",
+      "25 a 587",
+      "80 a 443"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": 85,
+    "question": "Jaké porty jsou uvedeny pro POP3 (nezabezpečeně / zabezpečeně TLS)?",
+    "options": [
+      "110 a 995",
+      "21 a 22",
+      "53 a 67"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": 86,
+    "question": "Co je typické pro hashování?",
+    "options": [
+      "Nelze z něj získat původní data, ale lze jej zkoušet prolomit (např. brute force / rainbow tables)",
+      "Vždy jde snadno dešifrovat stejným heslem",
+      "Používá se pouze u optických kabelů"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": 87,
+    "question": "Jaká je hlavní nevýhoda symetrického šifrování?",
+    "options": [
+      "Sdílí se jeden klíč a je nutné jej bezpečně doručit druhé straně",
+      "Vždy vyžaduje dva různé certifikáty od státu",
+      "Nelze jím zašifrovat text"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": 88,
+    "question": "Jaký algoritmus je uveden jako příklad asymetrické kryptografie?",
+    "options": [
+      "RSA",
+      "DHCP",
+      "RIP"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": 89,
+    "question": "Kolik certifikačních autorit v Česku je zmíněno v materiálu (Česká pošta, 1. certifikační autorita, eIdentity)?",
+    "options": [
+      "3",
+      "1",
+      "10"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": 90,
+    "question": "Co se posílá v prvním kroku zobrazeného TLS Handshake?",
+    "options": [
+      "Client Hello + řetězec",
+      "Server Hello + certifikát",
+      "Premaster key"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": 91,
+    "question": "Co je to MAC adresa?",
+    "options": [
+      "Fyzická adresa obsahující mj. kód výrobce a výrobku",
+      "Heslo do BIOSu",
+      "Název domény nejvyšší úrovně"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": 92,
+    "question": "Jaký je rozdíl mezi veřejným a privátním adresním prostorem IPv4?",
+    "options": [
+      "Privátní adresy jsou určeny pro vnitřní/lokální sítě, veřejné jsou směrovatelné v internetu",
+      "Privátní adresy mají vždy 128 bitů",
+      "Veřejné adresy nelze použít na routerech"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": 93,
+    "question": "K čemu slouží příkaz ping?",
+    "options": [
+      "Ověří odezvu na dané IP adrese / cíli",
+      "Zformátuje pevný disk",
+      "Nainstaluje operační systém"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": 94,
+    "question": "Co znamená zkratka lo / loopback?",
+    "options": [
+      "Lokální rozhraní odkazující na samotné zařízení (localhost)",
+      "Bezdrátový přístupový bod",
+      "Optický převodník"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": 95,
+    "question": "K čemu slouží příkaz smbstatus?",
+    "options": [
+      "Zobrazí stav Samba serveru",
+      "Změní časové pásmo",
+      "Vypne síťovou kartu"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": 96,
+    "question": "Jaká verze protokolu TLS je v materiálu označena jako doporučená oproti staršímu SSL?",
+    "options": [
+      "TLS (např. TLS 1.2 / 1.3), protože SSL není považován za bezpečný",
+      "SSL 1.0",
+      "Žádný ze zmíněných se nepoužívá"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": 97,
+    "question": "Co je to TTL v hlavičce IPv4 / při směrování?",
+    "options": [
+      "Životnost paketu / počítadlo, které se snižuje a při vypršení se paket zahodí",
+      "Typ optického vlákna",
+      "Název poštovní schránky"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": 98,
+    "question": "Jakou funkci má BDR v protokolu OSPF?",
+    "options": [
+      "Záložní pověřený router (Backup Designated Router)",
+      "Poštovní server",
+      "Kabelová zásuvka"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": 99,
+    "question": "Co znamená zkratka ssh / sconfig v kontextu správy serveru (dle zápisu)?",
+    "options": [
+      "sconfig je nástroj pro textovou konfiguraci Windows Serveru",
+      "sconfig je typ optického vlákna",
+      "sconfig je e-mailový protokol"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": 100,
+    "question": "Proč se u kroucené dvojlinky používá kroucení vodičů?",
+    "options": [
+      "Pomáhá omezovat rušení a ovlivnění přenosu dat",
+      "Zkracuje fyzickou délku budovy",
+      "Nahrazuje potřebu elektrické energie"
+    ],
+    "correctIndex": 0
+  }
+]
